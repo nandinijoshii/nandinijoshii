@@ -27,4 +27,4 @@ An end-to-end web application streamlining property listings, tenant records, re
 📫 Connect & Collaborate
 
 • Email: nandinijoshii78@gmail.com
-• LinkedIn: Nandini Joshi
+• LinkedIn: [Nandini Joshi(https://www.linkedin.com/in/nandini-joshi-99483436a linkdin )]
