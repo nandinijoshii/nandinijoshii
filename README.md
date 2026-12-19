@@ -19,7 +19,7 @@ I am a 3rd-year **B.Tech Artificial Intelligence & Machine Learning (AI/ML)** un
 
 #### 📫 Connect with Me
 **Email:** [nandinijoshii78@gmail.com]
-* **LinkedIn:** [Nandini Joshi](in/nandini-joshi-99483436a)
+* **LinkedIn:** [Nandini Joshi]([(https://www.linkedin.com/in/nandini-joshi-99483436a)])
 * **Goal:** Seeking AI/ML Research Internships & Collaborative Open-Source Projects
 
 - ⚡ Fun fact: ...
