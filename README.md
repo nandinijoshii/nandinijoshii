@@ -12,9 +12,13 @@ I am a 3rd-year **B.Tech Artificial Intelligence & Machine Learning (AI/ML)** un
 ---
 
 #### 🚀 Featured Projects *(Updating Soon with New AI/ML Builds)*
-* **[RentFix](https://github.com)** — A web-based rental property management system streamlining communication between tenants and property owners.
+* **[RentFix](https://rentfix.onrender.com)** — A web-based rental property management system streamlining communication between tenants and property owners.
 * *Upcoming:* **Custom NLP / Research Paper Implementation** — Currently working on fine-tuning transformer models and reproducing ML research benchmarks.
 
+---
+---
+
+* **[MediTrace AI](https://meditraceai-apm87pnqb4f9k3yrwxzcly.streamlit.app/)** — An intelligent AI healthcare assistant built with Python, Streamlit, and Google Gemini API that simplifies medical reports and tracks medications.
 ---
 
 #### 📫 Connect with Me
